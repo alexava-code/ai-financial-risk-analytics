@@ -1,0 +1,7 @@
+# Proposed dependencies; not yet validated.
+numpy
+pandas
+scikit-learn
+shap
+streamlit
+pytest
